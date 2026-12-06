@@ -1,0 +1,79 @@
+{
+  "version": "v3",
+  "same_writer_per_image": true,
+  "counts": {
+    "train": 60000,
+    "validation": 10000,
+    "test": 10000
+  },
+  "seeds": {
+    "train": 2031,
+    "validation": 2032,
+    "test": 2033
+  },
+  "writer_split_seed": 2030,
+  "validation_writer_share": 0.2,
+  "params": {
+    "height": 32,
+    "max_width": 256,
+    "length_range": [
+      3,
+      8
+    ],
+    "digit_height_px": [
+      19,
+      27
+    ],
+    "rotation_deg": 7,
+    "shear": 0.3,
+    "gap_px": [
+      -2,
+      5
+    ],
+    "thicker_stroke_prob": 0.25,
+    "thinner_stroke_prob": 0.2,
+    "digit_height_jitter_px": 1,
+    "rotation_jitter_deg": 3,
+    "shear_jitter": 0.05,
+    "gap_jitter_px": 2,
+    "gap_limit_px": [
+      -3,
+      6
+    ],
+    "vertical_jitter_px": 2,
+    "blur_prob": 0.5,
+    "blur_radius": [
+      0.3,
+      0.8
+    ],
+    "ink_peak": [
+      0.7,
+      1.0
+    ]
+  },
+  "split_stats": {
+    "train": {
+      "images_shrunk_to_fit_256px": 156,
+      "writers_available": 431,
+      "writers_used": 431,
+      "mnist_digits_available": 47790
+    },
+    "validation": {
+      "images_shrunk_to_fit_256px": 20,
+      "writers_available": 108,
+      "writers_used": 108,
+      "mnist_digits_available": 12210
+    },
+    "test": {
+      "images_shrunk_to_fit_256px": 27,
+      "writers_available": 297,
+      "writers_used": 297,
+      "mnist_digits_available": 10000
+    }
+  },
+  "writer_ids": "QMNIST extended labels (Yadav & Bottou, 2019), cot 2; https://raw.githubusercontent.com/facebookresearch/qmnist/master/",
+  "library_versions": {
+    "numpy": "2.5.5",
+    "pillow": "13.0.0"
+  }
+}

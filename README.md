@@ -6,10 +6,10 @@ We generated these images for the handwritten digit-string recognition task (Tas
 
 | Image | Label | Writer |
 |---|---|---|
-| <img src="mnist_sequences_v3/train/000002.png" height="64"> | `372` | 2284 |
-| <img src="mnist_sequences_v3/train/000005.png" height="64"> | `0404` | 41 |
-| <img src="mnist_sequences_v3/train/000000.png" height="64"> | `335790` | 2156 |
-| <img src="mnist_sequences_v3/train/000007.png" height="64"> | `29352947` | 124 |
+| <img src="mnist_sequences_v3/train/000002.png" width="140"> | `372` | 2284 |
+| <img src="mnist_sequences_v3/train/000005.png" width="258"> | `0404` | 41 |
+| <img src="mnist_sequences_v3/train/000000.png" width="238"> | `335790` | 2156 |
+| <img src="mnist_sequences_v3/train/000007.png" width="290"> | `29352947` | 124 |
 
 ## Contents
 
